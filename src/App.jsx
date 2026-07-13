@@ -1,10 +1,12 @@
 import { Route, Routes } from "react-router";
 
 import Layout from "./layout/Layout.jsx";
-import Register from "./auth/Register";
-import Login from "./auth/Login";
 import ActivitiesPage from "./activities/ActivitiesPage";
 import Activity from "./activities/Activity.jsx";
+import RoutinesPage from "./routines/RoutinesPage.jsx";
+import Routine from "./routines/Routine.jsx";
+import Register from "./auth/Register";
+import Login from "./auth/Login";
 import Error404 from "./Error404.jsx";
 
 /**
@@ -17,9 +19,11 @@ export default function App() {
     <Routes>
       <Route element={<Layout />}>
         <Route index element={<ActivitiesPage />} />
+        <Route path="/activities/:id" element={<Activity />} />
+        <Route path="/routines" element={<RoutinesPage />} />
+        <Route path="/routines/:id" element={<Routine />} />
         <Route path="/register" element={<Register />} />
         <Route path="/login" element={<Login />} />
-        <Route path="/activities/:id" element={<Activity />} />
         <Route path="*" element={<Error404 />} />
       </Route>
     </Routes>

@@ -1,7 +1,5 @@
 import { useState } from "react";
 import { Link } from "react-router";
-import { deleteActivity } from "../api/activities";
-import { useAuth } from "../auth/AuthContext";
 
 export default function ActivityList({ activities }) {
   return (

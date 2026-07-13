@@ -7,10 +7,10 @@ import ActivityForm from "./ActivityForm";
 export default function ActivitiesPage() {
   const [activities, setActivities] = useState([]);
 
-  const syncActivities = async () => {
+  async function syncActivities() {
     const data = await getActivities();
     setActivities(data);
-  };
+  }
 
   useEffect(() => {
     syncActivities();

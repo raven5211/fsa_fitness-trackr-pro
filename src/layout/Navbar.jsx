@@ -9,10 +9,9 @@ export default function Navbar() {
       <p>Fitness Trackr</p>
       <nav>
         <NavLink to={"/"}>Activities</NavLink>
+        <NavLink to={"/routines"}>Routines</NavLink>
         {token ? (
-          <NavLink to={"/"} onClick={() => logout()}>
-            Log out
-          </NavLink>
+          <NavLink onClick={() => logout()}>Log out</NavLink>
         ) : (
           <>
             <NavLink to={"/register"}>Register</NavLink>
